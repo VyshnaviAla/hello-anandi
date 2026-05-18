@@ -9,5 +9,7 @@ export default defineConfig({
     port: 3000,
     // Set to true if you want it to fail if port 3000 is already in use
     strictPort: false,
+    // This tells Vite to automatically open the browser when it's done loading!
+    open: true,
   }
 })
