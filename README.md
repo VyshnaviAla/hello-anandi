@@ -23,11 +23,24 @@ Before you begin, make sure you have the following installed on your system:
 
 ### Installation & Setup
 
-1.  **Download the project**
-    Download or clone this repository to your computer and open the `hello-anandi` folder.
+1.  **Get the Code**
+    Use Git to clone the repository to your computer.
+    
+    ```bash
+    git clone https://github.com/VyshnaviAla/hello-anandi.git
+    ```
+    
+    Alternatively, if you don't use Git, you can click the green `<> Code` button on the GitHub page and select **Download ZIP**.
 
-2.  **Start the app**
-    Simply double-click the **`hello_anandi_start.bat`** file! 
+2.  **Start the App**
+    Open the downloaded `hello-anandi` folder and simply double-click the file named **`hello_anandi_start.bat`**.
+    
+    **OR**, if you are still in your command line, simply navigate into the folder and run the file:
+    
+    ```bash
+    cd hello-anandi
+    hello_anandi_start.bat
+    ```
     
     *This will automatically install everything it needs, start the server, and automatically open the app in your web browser.*
 
